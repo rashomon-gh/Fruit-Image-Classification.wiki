@@ -1,4 +1,0 @@
-- [ ] Create basic classifier
-- [ ] Train with one sample
-- [ ] Train with more sample and check for accuracy
-- [ ] Optimize for Low res images
