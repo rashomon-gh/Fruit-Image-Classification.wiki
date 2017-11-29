@@ -38,3 +38,5 @@ Géron, A. (2017). Hands-on machine learning with Scikit-Learn and TensorFlow: c
 - Zeiler, M. D., & Fergus, R. (2014, September). Visualizing and understanding convolutional networks. In European conference on computer vision (pp. 818-833). Springer, Cham.
 - D.Hubel and T.Wiesel(1958). Single Unit Activity in Striate Cortex of Unrestrained Cats.
 - D.Hubel and T.Wiesel(1959). Receptive Fields of Single Neurones in the Cat's Striate Cortex.
+- D.Hubel and T.Wiesel(1968). Receptive Fields and Functional Architecture of Monkey Striate Cortex.
+- K.Fukushima(1980). Neocognition: A Self-organizing Neural Network Model for a Mechanism of Pattern Recognition Unaffacted by Shift in Position.
