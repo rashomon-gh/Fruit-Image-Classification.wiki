@@ -42,10 +42,5 @@ Géron, A. (2017). Hands-on machine learning with Scikit-Learn and TensorFlow: c
 - K.Fukushima(1980). Neocognition: A Self-organizing Neural Network Model for a Mechanism of Pattern Recognition Unaffacted by Shift in Position.
 
 - Y.LeCunn et al. (1998). Gradient Based Learning Applied to Document Recognition.
-- @misc{chollet2015keras,
-  title={Keras},
-  author={Chollet, Fran\c{c}ois and others},
-  year={2015},
-  publisher={GitHub},
-  howpublished={\url{https://github.com/fchollet/keras}},
-}
+
+- Chollet, François and others, Keras, (2015), Github Repository, [https://github.com/fchollet/keras](https://github.com/fchollet/keras)
