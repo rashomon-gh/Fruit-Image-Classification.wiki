@@ -36,4 +36,5 @@ Géron, A. (2017). Hands-on machine learning with Scikit-Learn and TensorFlow: c
 - Simonyan, K., & Zisserman, A. (2014). Very deep convolutional networks for large-scale image recognition. arXiv preprint arXiv:1409.1556.
 - “TensorFlow For Poets.” Google, Google, [codelabs.developers.google.com/codelabs/tensorflow-for-poets/](codelabs.developers.google.com/codelabs/tensorflow-for-poets/).
 - Zeiler, M. D., & Fergus, R. (2014, September). Visualizing and understanding convolutional networks. In European conference on computer vision (pp. 818-833). Springer, Cham.
-
+- D.Hubel and T.Wiesel(1958). Single Unit Activity in Striate Cortex of Unrestrained Cats.
+- D.Hubel and T.Wiesel(1959). Receptive Fields of Single Neurones in the Cat's Striate Cortex.
