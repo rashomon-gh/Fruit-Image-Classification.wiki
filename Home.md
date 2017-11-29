@@ -9,3 +9,7 @@ So far we've developed both binary and multi class image classifiers. We're also
 - [Md. Abdul Ahad Chowdhury](https://github.com/maacpiash)
 - [Ivan Kadery](https://github.com/ikadery)
 - [Tahsin Mahbub](https://github.com/TZM123)
+
+#### A little demo
+This was recorded during the initial days of our work but will give you some insight into the goal of the project.
+[https://youtu.be/b0BpKgHbKpI](https://youtu.be/b0BpKgHbKpI)
