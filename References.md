@@ -44,3 +44,5 @@ Géron, A. (2017). Hands-on machine learning with Scikit-Learn and TensorFlow: c
 - Y.LeCunn et al. (1998). Gradient Based Learning Applied to Document Recognition.
 
 - Chollet, François and others, Keras, (2015), Github Repository, [https://github.com/fchollet/keras](https://github.com/fchollet/keras)
+
+-  Géron.A (2017). Handds-On Machine Learning with Scikit-Learn & Tensorflow
