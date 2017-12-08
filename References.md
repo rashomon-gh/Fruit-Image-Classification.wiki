@@ -45,4 +45,4 @@ Géron, A. (2017). Hands-on machine learning with Scikit-Learn and TensorFlow: c
 
 - Chollet, François and others, Keras, (2015), Github Repository, [https://github.com/fchollet/keras](https://github.com/fchollet/keras)
 
--  Géron.A (2017). Handds-On Machine Learning with Scikit-Learn & Tensorflow
+-  Géron.A (2017). Hands-On Machine Learning with Scikit-Learn & Tensorflow
